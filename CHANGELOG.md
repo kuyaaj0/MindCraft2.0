@@ -1,3 +1,6 @@
+# January 14
+--New Member of github collaboration
+
 # January 9
 --firebase added
 --some additional fixes
